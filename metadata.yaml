@@ -1,0 +1,5 @@
+name: astrbot_plugin_newapi_signin
+desc: NewAPI 签到插件，支持多账号配置的增删改查与一键签到
+version: 1.0.0
+author: Scriptor
+repo: ""
